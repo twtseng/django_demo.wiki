@@ -1,7 +1,10 @@
 # Django games app
-
-# Summary
 This app holds simple games that my kids can play. The app is a coding playground to explore various django programming apis and other web frameworks.
+
+# Goals
+* Make the games responsive and work well on a phone and on a computer
+* Support facebook/google/github login
+* Support multiplayer games
 
 # Game ideas
 These are just ideas to work on. We can pick ones that look fun/interesting
